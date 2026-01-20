@@ -29,3 +29,5 @@ $router->group(['prefix' => 'api/v1'], function() use ($router) {
     $router->put('orders/{id}', ['uses' => 'OrderController@update']);
     $router->delete('orders/{id}', ['uses' => 'OrderController@destroy']);
 });
+
+// test
